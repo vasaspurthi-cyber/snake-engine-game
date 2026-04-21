@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent X",
+  "description": "A neon-themed Snake game combined with an AI music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
